@@ -1,5 +1,7 @@
 """Write the umbrella's one-sentence excuse to entry.txt."""
 
+# Entry length: 181 characters, within the 200-character limit.
+
 import os
 from pathlib import Path
 
